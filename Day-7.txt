@@ -1,0 +1,24 @@
+write testcases for updating product details of an E-commerce application
+Role-act as a senior QA Engineer for 8 years of experience at an e-commerce company
+content-add discounts for new products,change prices for old products and add 10% discount
+task-write test cases for upadating the product details of an e-commerce application
+constraints-write exactly 5 test cases,give moste related test cases and dont add fake prizes for product
+format-the output shouls be in table format with column names as 
+        TC-id | title | precondition | steps | expected output | actual output
+example- TC-101 | incorrect username | open login page | enter username and pass word | the username is invalid | invalid username
+
+Test cases for updating products:
+TC-id | title                | precondition         | steps                | expected results    |  actual results
+TC-01 | add discount to newly| open e-commerce app  | 1.go to product page | the price should be  | pass
+        added product           open product page     2.add 10% discount     updated and discount
+                                                      for new products        has added
+                                                      3.click save and exit
+TC-02 | update base price for| admin login to page | 1.go to product page  | the base price has to | pass
+        old products            open products page   2.update the base price  be changed and it 
+                                                     3.click update and save  displays the new price
+
+TC-03 | Apply a 10% discount to | Admin is logged in, | 1.open the edit page | 10% is reduction | pass
+        an existing product      an existing product    2.enter 10 in dicount  is calculated from 
+                                 with a valid base        percentage field      current price
+                                 price is selected.     3.click save	
+                                 
